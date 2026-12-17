@@ -1,5 +1,9 @@
 package com.glace;
 
+import com.glace.block.ModBlocks;
+import com.glace.entity.ModEntities;
+import com.glace.item.ModItemGroups;
+import com.glace.item.ModItems;
 import net.fabricmc.api.ModInitializer;
 
 import net.minecraft.resources.Identifier;
@@ -13,7 +17,10 @@ public class TNTMania implements ModInitializer {
 
 	@Override
 	public void onInitialize() {
-
+		ModEntities.init();
+		ModBlocks.init();
+		ModItems.init();
+		ModItemGroups.init();
 	}
 
 	public static Identifier id(String path) {
