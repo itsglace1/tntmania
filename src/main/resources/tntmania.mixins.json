@@ -5,7 +5,8 @@
 	"mixins": [
 		"PrimedTntAccessor",
 		"TntBlockMixin",
-		"FireBlockMixin"
+		"FireBlockMixin",
+		"LivingEntityMixin"
 	],
 	"injectors": {
 		"defaultRequire": 1

@@ -23,7 +23,7 @@ public class ModPrimedTnt extends PrimedTnt {
         this(ModEntities.ENTITY_TYPE, level);
         this.setPos(x, y, z);
         double rot = level.getRandom().nextDouble() * (double)((float)Math.PI * 2F);
-        this.setDeltaMovement(-Math.sin(rot) * 0.02, (double)0.2F, -Math.cos(rot) * 0.02);
+            this.setDeltaMovement(-Math.sin(rot) * 0.02, (double)0.2F, -Math.cos(rot) * 0.02);
         this.setFuse(block.getSettings().fuse());
         this.xo = x;
         this.yo = y;
@@ -61,7 +61,9 @@ public class ModPrimedTnt extends PrimedTnt {
         this.move(MoverType.SELF, this.getDeltaMovement());
         this.applyEffectsFromBlocks();
         this.setDeltaMovement(this.getDeltaMovement().scale((double)this.getAirDrag()));
-        if (this.onGround()) {
+        if (this.onGround() && getSettings().bounciness() > 0) {
+            this.setDeltaMovement(this.getDeltaMovement().multiply(0.7, (double)1.0F, 0.7));
+        } else if(this.onGround()) {
             this.setDeltaMovement(this.getDeltaMovement().multiply(0.7, (double)-0.5F, 0.7));
         }
 
@@ -78,5 +80,10 @@ public class ModPrimedTnt extends PrimedTnt {
                 this.level().addParticle(ParticleTypes.SMOKE, this.getX(), this.getY() + (double)0.5F, this.getZ(), (double)0.0F, (double)0.0F, (double)0.0F);
             }
         }
+    }
+
+    @Override
+    protected double getEntityBounciness() {
+        return getSettings().bounciness();
     }
 }

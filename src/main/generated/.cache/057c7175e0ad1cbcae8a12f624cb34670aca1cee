@@ -1,6 +1,8 @@
 // 26.2	-999999999-01-01T00:00:00	TNTMania/Block Loot Tables
 dc6bff9f4d4f328d636ab5286d94098037e4fc8a data/tntmania/loot_table/blocks/auto_ignite_tnt.json
+1ef5648d46cd4e0e6daa49d69a04407938a3cb4a data/tntmania/loot_table/blocks/bouncy_tnt.json
 8afb9ace1dfb2bba6d90f0e6055dfb3a91ca7d45 data/tntmania/loot_table/blocks/damage_tnt.json
+cd9c49a8bc08702477b6374ea0b45310a4c8a9ed data/tntmania/loot_table/blocks/glass_tnt.json
 13b0cd4f0e9efcbeea0a5edac54d46837ab10e83 data/tntmania/loot_table/blocks/instant_tnt.json
 87a6fc516618535cec6a2010853f0206c5820c0e data/tntmania/loot_table/blocks/knockback_tnt.json
 afbda0e27eb6a7036034734e2146ee60d88514e6 data/tntmania/loot_table/blocks/reinforced_sulfur_tnt.json

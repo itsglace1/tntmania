@@ -9,5 +9,18 @@
   "block.tntmania.auto_ignite_tnt": "Auto Ignite TNT",
   "block.tntmania.instant_tnt": "Insta-Boom TNT",
   "block.tntmania.damage_tnt": "Damage TNT",
-  "block.tntmania.knockback_tnt": "Knockback TNT"
+  "block.tntmania.knockback_tnt": "Knockback TNT",
+  "block.tntmania.glass_tnt": "Glass TNT",
+  "block.tntmania.bouncy_tnt": "Bouncy TNT",
+
+  "item.tntmania.glass_shard": "Glass Shard",
+
+  "entity.tntmania.glass_shrapnel": "Glass Shrapnel",
+
+  "death.attack.bleeding": "%1$s bled to death",
+  "death.attack.bleeding.player": "%1$s bled to death whilst fighting %2$s",
+  "death.attack.glass_shard_consume": "%1$s choked on a glass shard",
+  "death.attack.glass_shard_consume.player": "%1$s choked on a glass shard whilst fighting %2$s",
+  "death.attack.glass_shard": "%1$s was cut by a glass shard",
+  "death.attack.glass_shard.player": "%1$s was cut by a glass shard whilst fighting %2$s"
 }

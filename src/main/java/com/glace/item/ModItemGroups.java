@@ -22,6 +22,9 @@ public class ModItemGroups {
         output.accept(ModBlocks.INSTANT_TNT);
         output.accept(ModBlocks.DAMAGE_TNT);
         output.accept(ModBlocks.KNOCKBACK_TNT);
+        output.accept(ModBlocks.GLASS_TNT);
+        output.accept(ModBlocks.BOUNCY_TNT);
+        output.accept(ModItems.GLASS_SHARD);
     }).build();
 
 

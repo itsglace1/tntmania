@@ -21,6 +21,8 @@ public class ModLootTableProvider extends FabricBlockLootSubProvider {
         dropSelf(ModBlocks.INSTANT_TNT);
         dropSelf(ModBlocks.DAMAGE_TNT);
         dropSelf(ModBlocks.KNOCKBACK_TNT);
+        dropSelf(ModBlocks.GLASS_TNT);
+        dropSelf(ModBlocks.BOUNCY_TNT);
 
     }
 }
