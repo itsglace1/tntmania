@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/cube_bottom_top",
+  "textures": {
+    "bottom": "tntmania:block/bouncy_tnt_bottom",
+    "side": "tntmania:block/bouncy_tnt_side",
+    "top": "tntmania:block/bouncy_tnt_top"
+  }
+}
