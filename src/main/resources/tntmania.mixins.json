@@ -3,7 +3,9 @@
 	"package": "com.glace.mixin",
 	"compatibilityLevel": "JAVA_25",
 	"mixins": [
-		"PrimedTntAccessor"
+		"PrimedTntAccessor",
+		"TntBlockMixin",
+		"FireBlockMixin"
 	],
 	"injectors": {
 		"defaultRequire": 1

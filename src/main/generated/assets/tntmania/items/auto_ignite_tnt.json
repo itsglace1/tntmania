@@ -1,0 +1,6 @@
+{
+  "model": {
+    "type": "minecraft:model",
+    "model": "tntmania:block/auto_ignite_tnt"
+  }
+}

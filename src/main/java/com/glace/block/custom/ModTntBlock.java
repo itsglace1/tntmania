@@ -8,6 +8,7 @@ import net.minecraft.sounds.SoundSource;
 import net.minecraft.world.InteractionHand;
 import net.minecraft.world.InteractionResult;
 import net.minecraft.world.entity.LivingEntity;
+import net.minecraft.world.entity.item.PrimedTnt;
 import net.minecraft.world.entity.player.Player;
 import net.minecraft.world.entity.projectile.Projectile;
 import net.minecraft.world.item.ItemStack;
@@ -48,31 +49,25 @@ public class ModTntBlock extends TntBlock {
 
     @Override
     protected void onPlace(BlockState state, Level level, BlockPos pos, BlockState oldState, boolean movedByPiston) {
-        super.onPlace(state, level, pos, oldState, movedByPiston);
-    }
-
-    @Override
-    protected void neighborChanged(BlockState state, Level level, BlockPos pos, Block block, @org.jspecify.annotations.Nullable Orientation orientation, boolean movedByPiston) {
-        super.neighborChanged(state, level, pos, block, orientation, movedByPiston);
-    }
-
-    @Override
-    public BlockState playerWillDestroy(Level level, BlockPos pos, BlockState state, Player player) {
-        return super.playerWillDestroy(level, pos, state, player);
-    }
-
-    @Override
-    protected InteractionResult useItemOn(ItemStack itemStack, BlockState state, Level level, BlockPos pos, Player player, InteractionHand hand, BlockHitResult hitResult) {
-        return super.useItemOn(itemStack, state, level, pos, player, hand, hitResult);
-    }
-
-    @Override
-    protected void onProjectileHit(Level level, BlockState state, BlockHitResult blockHit, Projectile projectile) {
-        super.onProjectileHit(level, state, blockHit, projectile);
+        if(settings.autoIgnite() && !oldState.is(state.getBlock())) {
+            if(primeCustom(level, pos, null)) {
+                level.removeBlock(pos, false);
+            }
+        } else {
+            super.onPlace(state, level, pos, oldState, movedByPiston);
+        }
     }
 
     @Override
     public void wasExploded(ServerLevel level, BlockPos pos, Explosion explosion) {
-        super.wasExploded(level, pos, explosion);
+        if (level.getGameRules().get(GameRules.TNT_EXPLODES)) {
+            ModPrimedTnt primed = new ModPrimedTnt(level, pos.getX() + 0.5, pos.getY(), pos.getZ() + 0.5, explosion.getIndirectSourceEntity(), this);
+            primed.setFuse(PrimedTnt.getRandomShortFuse(primed.getFuse(), level.getRandom()));
+            level.addFreshEntity(primed);
+        }
+    }
+
+    public void onPrimedExplode(ServerLevel level, ModPrimedTnt tnt) {
+
     }
 }

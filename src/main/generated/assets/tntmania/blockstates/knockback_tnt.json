@@ -1,0 +1,7 @@
+{
+  "variants": {
+    "": {
+      "model": "tntmania:block/knockback_tnt"
+    }
+  }
+}

@@ -1,6 +1,7 @@
 package com.glace;
 
 import com.glace.block.ModBlocks;
+import com.glace.effect.ModEffects;
 import com.glace.entity.ModEntities;
 import com.glace.item.ModItemGroups;
 import com.glace.item.ModItems;
@@ -21,6 +22,7 @@ public class TNTMania implements ModInitializer {
 		ModBlocks.init();
 		ModItems.init();
 		ModItemGroups.init();
+		ModEffects.init();
 	}
 
 	public static Identifier id(String path) {

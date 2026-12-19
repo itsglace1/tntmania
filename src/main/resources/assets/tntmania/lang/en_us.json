@@ -1,3 +1,13 @@
 {
-  "itemGroup.tntmania": "TNTMania"
+  "itemGroup.tntmania": "TNTMania",
+
+  "effect.tntmania.bleeding": "Bleeding",
+
+  "block.tntmania.sulfur_tnt": "Sulfur TNT",
+  "block.tntmania.reinforced_sulfur_tnt": "Reinforced Sulfur TNT",
+  "block.tntmania.reinforced_tnt": "Reinforced TNT",
+  "block.tntmania.auto_ignite_tnt": "Auto Ignite TNT",
+  "block.tntmania.instant_tnt": "Insta-Boom TNT",
+  "block.tntmania.damage_tnt": "Damage TNT",
+  "block.tntmania.knockback_tnt": "Knockback TNT"
 }

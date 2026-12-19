@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/cube_bottom_top",
+  "textures": {
+    "bottom": "tntmania:block/reinforced_tnt_bottom",
+    "side": "tntmania:block/reinforced_tnt_side",
+    "top": "tntmania:block/reinforced_tnt_top"
+  }
+}
