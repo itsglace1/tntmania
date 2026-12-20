@@ -46,7 +46,7 @@ public class GlassShrapnel extends ThrowableItemProjectile {
         if(level() instanceof ServerLevel serverLevel) {
             Entity target = hitResult.getEntity();
             DamageSource source = damageSources().source(ModDamageTypes.GLASS_SHARD, this, getOwner());
-            target.hurtServer(serverLevel, source, 2.0f);
+            target.hurtServer(serverLevel, source, 10.0f);
             if (target instanceof LivingEntity living) {
                 living.addEffect(new MobEffectInstance(ModEffects.BLEEDING, 140 + random.nextInt(161), 0), getOwner());
             }

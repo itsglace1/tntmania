@@ -45,9 +45,9 @@ public class ModPrimedTnt extends PrimedTnt {
     protected void explode() {
         Level var2 = this.level();
         if (var2 instanceof ServerLevel level) {
-            if ((Boolean)level.getGameRules().get(GameRules.TNT_EXPLODES)) {
-                this.level().explode(this, Explosion.getDefaultDamageSource(this.level(), this), new TntExplosionCalculator(getSettings().damageMultiplier(), getSettings().knockbackMultiplier()), this.getX(), this.getY((double)0.0625F), this.getZ(), getSettings().power(), false, getSettings().breaksBlocks() ? Level.ExplosionInteraction.TNT: Level.ExplosionInteraction.NONE);
-                if(getBlockState().getBlock() instanceof ModTntBlock modTntBlock) {
+            if ((Boolean) level.getGameRules().get(GameRules.TNT_EXPLODES)) {
+                TntExplosions.explode(level, this, getX(), this.getY((double)0.0625F), getZ(), getSettings());
+                if (getBlockState().getBlock() instanceof ModTntBlock modTntBlock) {
                     modTntBlock.onPrimedExplode(level, this);
                 }
             }

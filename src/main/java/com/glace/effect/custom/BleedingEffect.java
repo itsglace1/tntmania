@@ -14,7 +14,7 @@ public class BleedingEffect extends MobEffect {
 
     @Override
     public boolean shouldApplyEffectTickThisTick(int tickCount, int amplification) {
-        if(tickCount % Math.max(1, 40 >> amplification) == 0) {
+        if(tickCount % Math.max(1, 30 >> amplification) == 0) {
             return true;
         }
         return super.shouldApplyEffectTickThisTick(tickCount, amplification);

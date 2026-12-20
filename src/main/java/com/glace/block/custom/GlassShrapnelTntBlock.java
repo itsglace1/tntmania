@@ -13,11 +13,12 @@ public class GlassShrapnelTntBlock extends ModTntBlock {
 
     @Override
     public void onPrimedExplode(ServerLevel level, ModPrimedTnt tnt) {
-        for(int i = 0; i < 24; i++) {
-            double alpha = level.getRandom().nextDouble() * 2 * (Math.PI);
-            double y = -0.2 + level.getRandom().nextDouble() * 1.2;
+        double startAngle = level.getRandom().nextDouble() * 2 * Math.PI;
+        for(int i = 0; i < 40; i++) {
+            double alpha = startAngle + i * (2 * Math.PI / 40);
+            double y = 0.15  + level.getRandom().nextDouble() * 0.5;
             double r = Math.sqrt(1 - y * y);
-            double speed = 0.8 + level.getRandom().nextDouble() * 0.4;
+            double speed = 0.5 + level.getRandom().nextDouble() * 0.2;
             GlassShrapnel shard = new GlassShrapnel(level, tnt.getX(), tnt.getY() + 0.5, tnt.getZ(), tnt.getOwner());
             shard.shoot(r * Math.cos(alpha), y, r * Math.sin(alpha), (float)speed, 0);
             level.addFreshEntity(shard);
